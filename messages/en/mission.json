@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "title": "Our mission",
+    "description": "VetMiMi offers online art therapy for people from Myanmar, especially young people affected by the war. Paid international sessions help fund free support in Myanmar."
+  },
+  "hero": {
+    "label": "Our mission",
+    "title": "Art therapy for people from Myanmar, wherever they are.",
+    "lead": "The war in Myanmar has left many people, and especially young people, carrying loss, fear and an uncertain future. VetMiMi exists to give them a safe place to rebuild their mental strength.",
+    "text": "Sessions happen online, so someone in Yangon, on the border or abroad can meet Daw Mi privately, in English or Burmese.",
+    "cta": "Book a session"
+  },
+  "model": {
+    "label": "How it works",
+    "title": "Paid sessions help fund free ones.",
+    "intro": "VetMiMi is a small, founder-led practice. We keep the model simple so the help can reach the people who need it most.",
+    "book": {
+      "title": "Book online",
+      "text": "Clients choose a time on the website and get a private link for their session. No account or app is needed."
+    },
+    "meet": {
+      "title": "Meet one to one",
+      "text": "Each session is a private video call with Daw Mi, with a shared drawing board for making art together."
+    },
+    "fund": {
+      "title": "Give back",
+      "text": "Income from international clients goes toward free and low-cost support for people in Myanmar."
+    }
+  },
+  "field": {
+    "label": "On the ground",
+    "title": "Experience that started long before the website.",
+    "text": "Daw Mi has worked on the ground with organisations such as Good Shepherd, supporting homeless children and helping young people rebuild their mental strength and find a path into work. VetMiMi brings that care online, so distance is no longer a barrier.",
+    "photoAlt": "Daw Mi kneeling beside a large group artwork at Royal North Shore Hospital"
+  },
+  "founders": {
+    "label": "Who we are",
+    "title": "Two co-founders.",
+    "dawMi": {
+      "name": "Daw Mi (Mimi Eieyeh)",
+      "role": "Co-founder and art psychotherapist",
+      "text": "A qualified art psychotherapist and registered nurse in Sydney, with over 14 years in community mental health. She leads every session."
+    },
+    "noel": {
+      "name": "Noel Paing Oak Soe",
+      "role": "Co-founder and engineer",
+      "text": "A software engineer who designed and built the VetMiMi platform: online booking, video sessions, the bilingual website and the tools Daw Mi uses to run the practice. It runs on Amazon Web Services."
+    },
+    "aboutLink": "More about Daw Mi →"
+  },
+  "next": {
+    "label": "What comes next",
+    "title": "Growing into a charity.",
+    "text": "We plan to register VetMiMi as a non-profit organisation, so we can accept donations and offer more free sessions to people in Myanmar."
+  },
+  "end": {
+    "title": "Start with one session.",
+    "text": "Book a time that suits you, or ask a question first.",
+    "label": "Book a session"
+  }
+}

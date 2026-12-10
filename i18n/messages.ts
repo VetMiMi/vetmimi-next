@@ -6,6 +6,7 @@ export const NAMESPACES = [
   "common",
   "home",
   "about",
+  "mission",
   "portfolio",
   "artOfWellness",
   "services",

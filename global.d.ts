@@ -2,6 +2,7 @@ import type { routing } from "@/i18n/routing";
 import type common from "./messages/en/common.json";
 import type home from "./messages/en/home.json";
 import type about from "./messages/en/about.json";
+import type mission from "./messages/en/mission.json";
 import type portfolio from "./messages/en/portfolio.json";
 import type artOfWellness from "./messages/en/artOfWellness.json";
 import type services from "./messages/en/services.json";
@@ -21,6 +22,7 @@ declare module "next-intl" {
       common: typeof common;
       home: typeof home;
       about: typeof about;
+      mission: typeof mission;
       portfolio: typeof portfolio;
       artOfWellness: typeof artOfWellness;
       services: typeof services;

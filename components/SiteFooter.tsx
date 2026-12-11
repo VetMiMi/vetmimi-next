@@ -77,6 +77,7 @@ export default function SiteFooter() {
               title={t("footer.explore")}
               links={[
                 [t("nav.about"), "/about"],
+                [t("nav.mission"), "/our-mission"],
                 [t("nav.services"), "/services"],
                 [t("nav.artOfWellness"), "/art-of-wellness"],
                 [t("nav.portfolio"), "/portfolio"],

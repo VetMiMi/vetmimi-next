@@ -14,11 +14,15 @@ export function siteUrl(): string {
   return "http://localhost:3000";
 }
 
-// Whether this deployment is the live site, which alone is crawled and pings
-// IndexNow: the self-hosted image built with SITE_ENV=production. Vercel's
-// copy is never crawled, so search sees one site.
+// Whether this deployment is public, so it is crawled and pings IndexNow:
+// the self-hosted image built with SITE_ENV=production, and Vercel
+// production, which AWS and other reviewers are given as the website.
+// Previews and local builds never are.
 export function isLiveSite(): boolean {
-  return process.env.SITE_ENV === "production";
+  return (
+    process.env.SITE_ENV === "production" ||
+    process.env.VERCEL_ENV === "production"
+  );
 }
 
 // The absolute URL of a page in one language. English keeps the bare path

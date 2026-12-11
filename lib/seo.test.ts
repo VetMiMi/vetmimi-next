@@ -55,9 +55,12 @@ describe("live site", () => {
     assert.equal(isLiveSite(), true);
   });
 
-  it("is not Vercel, a preview or a local build", () => {
+  it("is Vercel production too", () => {
     setEnv({ VERCEL_ENV: "production" });
-    assert.equal(isLiveSite(), false);
+    assert.equal(isLiveSite(), true);
+  });
+
+  it("is not a preview or a local build", () => {
     setEnv({ VERCEL_ENV: "preview" });
     assert.equal(isLiveSite(), false);
     setEnv({});

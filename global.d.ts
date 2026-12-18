@@ -9,6 +9,7 @@ import type services from "./messages/en/services.json";
 import type stories from "./messages/en/stories.json";
 import type contact from "./messages/en/contact.json";
 import type book from "./messages/en/book.json";
+import type chat from "./messages/en/chat.json";
 import type manage from "./messages/en/manage.json";
 import type session from "./messages/en/session.json";
 import type legal from "./messages/en/legal.json";
@@ -29,6 +30,7 @@ declare module "next-intl" {
       stories: typeof stories;
       contact: typeof contact;
       book: typeof book;
+      chat: typeof chat;
       manage: typeof manage;
       session: typeof session;
       legal: typeof legal;

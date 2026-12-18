@@ -13,6 +13,7 @@ export const NAMESPACES = [
   "stories",
   "contact",
   "book",
+  "chat",
   "manage",
   "session",
   "legal",

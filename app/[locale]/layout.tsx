@@ -14,6 +14,10 @@ import {
   notoSerifMyanmar,
 } from "../fonts";
 
+// Every public page is rendered again after a minute at most, so the chat
+// shows soon after the API gets its Gemini key (components/chat/Chat.tsx).
+export const revalidate = 60;
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }

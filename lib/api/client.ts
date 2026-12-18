@@ -5,10 +5,15 @@ import { ApiError } from "./problem";
 const TIMEOUT_MS = 10_000;
 const UPLOAD_TIMEOUT_MS = 120_000;
 
-// Content reads may opt into Next's data cache with tags (ADR-008); every
-// other call is fresh. A call known to be slow (the AI assistant) may wait
-// longer than the usual ten seconds.
-export type CallOptions = { tags?: string[]; timeoutMs?: number };
+// Content reads may opt into Next's data cache with tags (ADR-008), and a
+// read that may be a little old with `revalidate` seconds; every other call
+// is fresh. A call known to be slow (the AI assistant) may wait longer than
+// the usual ten seconds.
+export type CallOptions = {
+  tags?: string[];
+  revalidate?: number;
+  timeoutMs?: number;
+};
 
 export type Query = Record<
   string,
@@ -69,7 +74,7 @@ function parseBody(text: string) {
 // One call: the data on success (undefined for 204), an ApiError otherwise.
 async function send<T>(
   auth: Record<string, string>,
-  { tags, timeoutMs = TIMEOUT_MS }: CallOptions,
+  { tags, revalidate, timeoutMs = TIMEOUT_MS }: CallOptions,
   { method, path, query, body, headers: extra }: Request,
 ): Promise<T> {
   let response: Response;
@@ -84,7 +89,9 @@ async function send<T>(
       },
       body: body === undefined ? undefined : JSON.stringify(body),
       signal: AbortSignal.timeout(timeoutMs),
-      ...(tags ? { next: { tags } } : { cache: "no-store" }),
+      ...(tags || revalidate
+        ? { next: { tags, revalidate } }
+        : { cache: "no-store" }),
     });
     text = await response.text();
   } catch (cause) {
@@ -135,7 +142,7 @@ export function publicApi(options: CallOptions = {}) {
   return client(
     async () => ({
       "X-Service-Key": requireEnv("API_SERVICE_KEY"),
-      ...(options.tags ? {} : await visitorIp()),
+      ...(options.tags || options.revalidate ? {} : await visitorIp()),
     }),
     options,
   );

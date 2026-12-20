@@ -22,7 +22,11 @@ import cecatRedCurrent from "@/assets/artworks/cecat-red-current.webp";
 
 export type HighlightId = "humanExperienceWeek" | "artOfWellness" | "cecat";
 export type HighlightLinkId =
-  "aboutProgram" | "northFoundation" | "readEssay" | "cecatDirectory";
+  | "seeArtworks"
+  | "aboutProgram"
+  | "northFoundation"
+  | "readEssay"
+  | "cecatDirectory";
 
 type SourceLink = { href: string; label: HighlightLinkId; external?: boolean };
 
@@ -34,7 +38,11 @@ export type Highlight = {
 
 // Evidence of Daw Mi's work, each backed by a photo or an outside source.
 export const HIGHLIGHTS: Highlight[] = [
-  { id: "humanExperienceWeek", img: hewPhoto, links: [] },
+  {
+    id: "humanExperienceWeek",
+    img: hewPhoto,
+    links: [{ href: "#artworks", label: "seeArtworks" }],
+  },
   {
     id: "artOfWellness",
     img: groupArtwork,

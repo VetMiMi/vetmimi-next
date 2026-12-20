@@ -49,7 +49,7 @@ export default async function Portfolio({
         </h2>
         <div className="mt-2 grid grid-cols-3 gap-[clamp(28px,4vw,48px)] max-lg:grid-cols-2 max-md:grid-cols-1">
           {HIGHLIGHTS.map((item) => (
-            <article key={item.id}>
+            <article key={item.id} className="flex flex-col">
               {/* The same soft mat frame as About and Art of Wellness. */}
               <figure className="mb-[1.4rem] rounded-card bg-[#eee4e2] p-3">
                 <Image
@@ -72,29 +72,28 @@ export default async function Portfolio({
                 {t(`highlights.items.${item.id}.role`)}
               </p>
               <p className={ed.text}>{t(`highlights.items.${item.id}.text`)}</p>
-              {item.links.length > 0 && (
-                <p className={`${ed.text} flex flex-wrap gap-x-5 gap-y-2`}>
-                  {item.links.map((link) =>
-                    link.external ? (
-                      <ExternalLink
-                        key={link.href}
-                        className={ed.link}
-                        href={link.href}
-                      >
-                        {t(`highlights.links.${link.label}`)}
-                      </ExternalLink>
-                    ) : (
-                      <Link
-                        key={link.href}
-                        className={ed.link}
-                        href={link.href}
-                      >
-                        {t(`highlights.links.${link.label}`)}
-                      </Link>
-                    ),
-                  )}
-                </p>
-              )}
+              {/* Pinned to the bottom, so the three rows of links line up. */}
+              <p className="mt-auto flex flex-wrap gap-x-5 gap-y-2">
+                {item.links.map((link) =>
+                  link.external ? (
+                    <ExternalLink
+                      key={link.href}
+                      className={ed.link}
+                      href={link.href}
+                    >
+                      {t(`highlights.links.${link.label}`)}
+                    </ExternalLink>
+                  ) : link.href.startsWith("#") ? (
+                    <a key={link.href} className={ed.link} href={link.href}>
+                      {t(`highlights.links.${link.label}`)}
+                    </a>
+                  ) : (
+                    <Link key={link.href} className={ed.link} href={link.href}>
+                      {t(`highlights.links.${link.label}`)}
+                    </Link>
+                  ),
+                )}
+              </p>
             </article>
           ))}
         </div>
@@ -103,7 +102,7 @@ export default async function Portfolio({
       <section className="bg-paper" aria-labelledby="artworks">
         <div className={`${ed.container} ${ed.section}`}>
           <p className={ed.label}>{t("artworks.label")}</p>
-          <h2 id="artworks" className={ed.h2}>
+          <h2 id="artworks" className={`${ed.h2} scroll-mt-32`}>
             {t("artworks.title")}
           </h2>
           <p className={`${ed.text} text-[0.9rem]`}>{t("artworks.hint")}</p>

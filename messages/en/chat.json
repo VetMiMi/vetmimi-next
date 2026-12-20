@@ -1,0 +1,70 @@
+{
+  "launcher": {
+    "open": "Chat with the VetMiMi assistant",
+    "close": "Close the chat"
+  },
+  "title": "VetMiMi assistant",
+  "badge": "AI assistant",
+  "startOver": "Start over",
+  "close": "Close the chat",
+  "welcome": "Hello, I'm VetMiMi's AI assistant. I can tell you about Daw Mi's services and how sessions work, and help you choose a time to book. What would you like to know?",
+  "from": {
+    "user": "You said:",
+    "assistant": "The assistant said:"
+  },
+  "starters": {
+    "label": "Questions to start with",
+    "offer": "What does VetMiMi offer?",
+    "book": "Help me book a session",
+    "online": "How does online art therapy work?"
+  },
+  "suggestions": "Suggested questions",
+  "typing": "The assistant is writing…",
+  "input": {
+    "label": "Your message",
+    "placeholder": "Ask a question…",
+    "send": "Send message"
+  },
+  "notice": "An AI assistant, not a therapist. Please don't share private health details. Messages are processed by Google's Gemini and are not saved by VetMiMi.",
+  "errors": {
+    "rateLimited": "You've sent a lot of messages. Please try again in a little while.",
+    "failed": "The assistant is resting. Please try again later, or <link>contact us</link>."
+  },
+  "services": {
+    "label": "Services you can book",
+    "choose": "I'd like to book {name}"
+  },
+  "times": {
+    "label": "Free times for {service}",
+    "day": "{date} · {zone}",
+    "none": "No free times are showing for the next two weeks.",
+    "all": "See all times"
+  },
+  "booking": {
+    "label": "Appointment request",
+    "chooseTime": "Choose a time for your appointment.",
+    "dismiss": "Not now",
+    "sent": "Your appointment request was sent.",
+    "fullPage": "Open the full booking page"
+  },
+  "article": "Article",
+  "pages": {
+    "book": "Book an appointment",
+    "services": "See all services",
+    "contact": "Contact Daw Mi",
+    "about": "About Daw Mi",
+    "mission": "Our mission",
+    "art-of-wellness": "The Art of Wellness",
+    "portfolio": "Portfolio",
+    "stories": "Stories & Insights",
+    "privacy": "Privacy Policy"
+  },
+  "crisis": {
+    "title": "If you need help now",
+    "emergency": "If you are in immediate danger, call 000, Australia's emergency number.",
+    "lifeline": "Lifeline is open 24 hours a day on 13 11 14.",
+    "elsewhere": "Outside Australia, call your local emergency number.",
+    "callEmergency": "Call 000",
+    "callLifeline": "Call Lifeline 13 11 14"
+  }
+}

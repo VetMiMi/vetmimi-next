@@ -36,6 +36,19 @@
       "link": "Learn about The Art of Wellness →"
     }
   },
+  "mission": {
+    "label": "Our mission",
+    "title": "Art therapy for people from Myanmar, wherever they are.",
+    "lead": "The war in Myanmar has left many people, and especially young people, carrying loss, fear and an uncertain future. VetMiMi exists to give them a safe place to rebuild their mental strength.",
+    "online": {
+      "title": "Meet one to one",
+      "text": "Sessions happen online, so someone in Yangon, on the border or abroad can meet Daw Mi privately, in English or Burmese."
+    },
+    "fund": {
+      "title": "Paid sessions help fund free ones.",
+      "text": "Income from international clients goes toward free and low-cost support for people in Myanmar."
+    }
+  },
   "video": {
     "label": "Meet Daw Mi",
     "title": "Hear it from Daw Mi.",

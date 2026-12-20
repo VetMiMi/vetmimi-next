@@ -20,7 +20,6 @@ export type ChatPage =
   | "services"
   | "contact"
   | "about"
-  | "mission"
   | "art-of-wellness"
   | "portfolio"
   | "stories"

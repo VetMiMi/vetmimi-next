@@ -56,6 +56,9 @@ const nextConfig: NextConfig = {
         destination: "/my/portfolio",
         permanent: true,
       },
+      // Our Mission became a section of the About page.
+      { source: "/our-mission", destination: "/about", permanent: true },
+      { source: "/my/our-mission", destination: "/my/about", permanent: true },
     ];
   },
 };

@@ -6,14 +6,7 @@ import type { Locale } from "../api/types/shared.ts";
 // whole; from the booking flow, only how a request works and that the
 // practice is not a crisis service. The rest of it is buttons and errors.
 
-const AREAS = [
-  "services",
-  "home",
-  "about",
-  "mission",
-  "artOfWellness",
-  "contact",
-];
+const AREAS = ["services", "home", "about", "artOfWellness", "contact"];
 const BOOKING_PARTS = ["metadata", "boundary"];
 // The API's limit for the text.
 const MAX_CHARACTERS = 40_000;

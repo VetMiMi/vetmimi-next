@@ -129,6 +129,21 @@ export default async function About({ params }: PageProps<"/[locale]/about">) {
           </div>
         </div>
       </section>
+      <section className={`${ed.container} ${ed.section}`}>
+        <p className={ed.label}>{t("mission.label")}</p>
+        <h2 className={ed.h2}>{t("mission.title")}</h2>
+        <p className={ed.lead}>{t("mission.lead")}</p>
+        <div className="mt-9 grid grid-cols-2 gap-[30px] max-md:grid-cols-1">
+          <div className={principle}>
+            <h3 className={ed.h3}>{t("mission.online.title")}</h3>
+            <p className={blockText}>{t("mission.online.text")}</p>
+          </div>
+          <div className={principle}>
+            <h3 className={ed.h3}>{t("mission.fund.title")}</h3>
+            <p className={blockText}>{t("mission.fund.text")}</p>
+          </div>
+        </div>
+      </section>
       <VideoIntro />
       <section className={`${ed.container} ${ed.section}`}>
         <p className={ed.label}>{t("workingTogether.label")}</p>

@@ -7,7 +7,6 @@ export const CHAT_PAGES: Record<ChatPage, string> = {
   services: "/services",
   contact: "/contact",
   about: "/about",
-  mission: "/our-mission",
   "art-of-wellness": "/art-of-wellness",
   portfolio: "/portfolio",
   stories: "/stories",

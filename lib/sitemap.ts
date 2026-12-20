@@ -6,7 +6,6 @@ import { pageAlternates } from "./seo.ts";
 const PAGES = [
   "/",
   "/about",
-  "/our-mission",
   "/services",
   "/art-of-wellness",
   "/portfolio",

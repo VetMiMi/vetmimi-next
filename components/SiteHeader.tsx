@@ -12,7 +12,6 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 
 const NAV_LINKS = [
   { key: "about", to: "/about" },
-  { key: "mission", to: "/our-mission" },
   { key: "services", to: "/services" },
   { key: "artOfWellness", to: "/art-of-wellness" },
   { key: "portfolio", to: "/portfolio" },
